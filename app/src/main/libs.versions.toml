@@ -1,0 +1,4 @@
+toml
+[libraries]
+# ... keep existing libraries ...
+androidx-compose-material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended" }
